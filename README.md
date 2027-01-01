@@ -33,4 +33,8 @@ Based in Islamabad, Pakistan. Currently pursuing a BS in Computer Science at Bah
 
 Interested in AI agents, automation, and building useful software? Let's connect.
 
-[LinkedIn](https://www.linkedin.com/in/saifali109/) &nbsp; / &nbsp; [GitHub](https://github.com/Saif-Ali-109) &nbsp; / &nbsp; [Email](mailto:rsaif6863322@gmail.com)
+<p align="center">
+  <a href="https://github.com/Saif-Ali-109"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/saifali109/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://saif-portfolio-sand.vercel.app/contact"><img src="https://img.shields.io/badge/Portfolio_Contact-141B18?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio contact page" /></a>
+</p>
