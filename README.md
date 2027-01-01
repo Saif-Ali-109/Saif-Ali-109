@@ -25,7 +25,7 @@ Based in Islamabad, Pakistan. Currently pursuing a BS in Computer Science at Bah
 
 <p align="center"><img src="https://streak-stats.demolab.com/?user=Saif-Ali-109&amp;theme=dark&amp;hide_border=true&amp;disable_animations=true&amp;background=141B18&amp;ring=9ABCA6&amp;fire=9ABCA6&amp;currStreakLabel=9ABCA6" alt="GitHub contribution statistics: total contributions, current streak and longest streak" width="495" /></p>
 
-<p align="center"><img src="https://ghchart.rshah.org/9ABCA6/Saif-Ali-109" alt="Saif Ali’s GitHub contribution calendar for the last year" width="100%" /></p>
+<p align="center"><img src="https://gh-heat.anishroy.com/api/Saif-Ali-109/svg?darkMode=true&amp;transparent=true&amp;colors=343b38%2C527762%2C659477%2C79ad8a%2C91cba2" alt="Saif Ali’s GitHub contribution calendar for the last year" width="100%" /></p>
 
 <sub>GitHub activity reflects data available to GitHub and the streak service. Widgets may be cached or temporarily unavailable.</sub>
 
