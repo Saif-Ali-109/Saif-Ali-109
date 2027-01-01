@@ -1,66 +1,38 @@
-# Hi, I'm Saif Ali 👋
+<p align="center"><img src="assets/profile-soft.svg" alt="Saif Ali — AI Agent Builder building agentic workflows, RAG systems and AI automation." width="100%" /></p>
 
-### Agentic AI Developer | AI Engineer in Progress
+<p align="center"><a href="https://www.linkedin.com/in/saifali109/">LinkedIn</a> &nbsp; / &nbsp; <a href="https://github.com/Saif-Ali-109">GitHub</a> &nbsp; / &nbsp; <a href="mailto:rsaif6863322@gmail.com">Contact</a></p>
 
-I build practical AI-powered applications, agent workflows, and developer tools. My current focus is **LLM applications, multi-agent systems, RAG, and Python/TypeScript engineering**.
+## About
 
-- 🎓 BS Computer Science student at **Bahria University, Islamabad**
-- 🧠 Studying **AI Automation Engineering** through PIAIC
-- 🔭 Exploring agentic workflows, tool-using agents, and reliable AI systems
-- 🌱 Continuously improving my skills in backend engineering, system design, and applied AI
-- 🤝 Interested in open-source collaboration, internships, and junior AI engineering opportunities
+I'm an AI Agent Builder focused on turning problems into agentic workflows. I build practical AI-powered applications, multi-agent systems, and retrieval-augmented generation tools, with an emphasis on reliable execution, clear evidence, and human verification.
 
----
+Based in Islamabad, Pakistan. Currently pursuing a BS in Computer Science at Bahria University and studying AI Automation Engineering through PIAIC.
 
-### 🛠️ Tech Stack
+## Core toolkit
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+<img src="assets/toolkit-soft.svg" alt="AI and agents: LLM applications, RAG, LangGraph, agent workflows and MCP. Backend: Python, FastAPI, TypeScript, PostgreSQL and REST APIs. Tools: Git, GitHub, Docker, Linux, Vercel and CI/CD." width="100%" />
 
-**AI & Backend**  
-![LLMs](https://img.shields.io/badge/LLM_Applications-412991?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-0A7EA4?style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+## Selected work
 
-**Tools & Platforms**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+<p>
+  <a href="https://github.com/Saif-Ali-109/Fleet"><img src="assets/fleet-soft.svg" alt="Fleet: multi-agent GitHub issue analysis and implementation workflow." width="49%" /></a>
+  <a href="https://github.com/Saif-Ali-109/DocPilot"><img src="assets/docpilot-soft.svg" alt="DocPilot: evidence-driven RAG for technical documentation with citations." width="49%" /></a>
+  <a href="https://github.com/Saif-Ali-109/Enterprise-Intelligence-RAG"><img src="assets/enterprise-soft.svg" alt="Enterprise Intelligence RAG: enterprise knowledge retrieval with grounded answers." width="49%" /></a>
+  <a href="https://github.com/Saif-Ali-109/Self-Healer"><img src="assets/self-healer-soft.svg" alt="Self-Healer: automated diagnosis and recovery workflow experiments." width="49%" /></a>
+</p>
 
----
+<sub>Select a project card to view its public repository.</sub>
 
-### 🚀 Featured Projects
+## Activity
 
-| Project | What it is |
-|---|---|
-| [Fleet](https://github.com/Saif-Ali-109/Fleet) | Multi-agent workflow for analyzing GitHub issues and coordinating implementation tasks. |
-| [DocPilot](https://github.com/Saif-Ali-109/DocPilot) | Document-focused RAG application for asking questions over knowledge sources. |
-| [Self-Healer](https://github.com/Saif-Ali-109/Self-Healer) | Experiment in automated diagnosis and recovery workflows for software systems. |
-| [Enterprise Intelligence RAG](https://github.com/Saif-Ali-109/Enterprise-Intelligence-RAG) | Retrieval-augmented generation project focused on enterprise knowledge access. |
-| [ragkit](https://github.com/Saif-Ali-109/ragkit) | Reusable toolkit and experiments for retrieval-augmented generation. |
-| [Connext](https://github.com/Saif-Ali-109/Connext) | Application project exploring connected user experiences. |
-| [Gravity Flip](https://github.com/Saif-Ali-109/Gravity-Flip) | Small interactive game project. |
+<p align="center"><img src="https://streak-stats.demolab.com/?user=Saif-Ali-109&amp;theme=dark&amp;hide_border=true&amp;disable_animations=true&amp;background=141B18&amp;ring=9ABCA6&amp;fire=9ABCA6&amp;currStreakLabel=9ABCA6" alt="GitHub contribution statistics: total contributions, current streak and longest streak" width="495" /></p>
 
----
+<p align="center"><img src="assets/contribution-calendar.svg" alt="Contribution activity visual placeholder. The live contribution graph is available on the GitHub profile." width="100%" /></p>
 
-### 📊 GitHub
+<sub>GitHub activity reflects data available to GitHub and the streak service. Widgets may be cached or temporarily unavailable.</sub>
 
-![GitHub Stats](https://saif-github-readme-stats.vercel.app/api?username=Saif-Ali-109&show_icons=true&hide_border=true&rank_icon=github)
-![Top Languages](https://saif-github-readme-stats.vercel.app/api/top-langs/?username=Saif-Ali-109&layout=compact&hide_border=true)
+## Let's connect
 
----
+Interested in AI agents, automation, and building useful software? Let's connect.
 
-### 🤝 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saifali109/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Saif-Ali-109)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rsaif6863322@gmail.com)
-
----
-
-*Learning, building, and shipping — one iteration at a time.*
+[LinkedIn](https://www.linkedin.com/in/saifali109/) &nbsp; / &nbsp; [GitHub](https://github.com/Saif-Ali-109) &nbsp; / &nbsp; [Email](mailto:rsaif6863322@gmail.com)
