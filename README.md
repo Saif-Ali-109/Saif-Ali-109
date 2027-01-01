@@ -1,7 +1,5 @@
 <p align="center"><img src="assets/profile-soft.svg" alt="Saif Ali — AI Agent Builder building agentic workflows, RAG systems and AI automation." width="100%" /></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/saifali109/">LinkedIn</a> &nbsp; / &nbsp; <a href="https://github.com/Saif-Ali-109">GitHub</a> &nbsp; / &nbsp; <a href="mailto:rsaif6863322@gmail.com">Contact</a></p>
-
 ## About
 
 I'm an AI Agent Builder focused on turning problems into agentic workflows. I build practical AI-powered applications, multi-agent systems, and retrieval-augmented generation tools, with an emphasis on reliable execution, clear evidence, and human verification.
@@ -12,7 +10,7 @@ Based in Islamabad, Pakistan. Currently pursuing a BS in Computer Science at Bah
 
 <img src="assets/toolkit-soft.svg" alt="AI and agents: LLM applications, RAG, LangGraph, agent workflows and MCP. Backend: Python, FastAPI, TypeScript, PostgreSQL and REST APIs. Tools: Git, GitHub, Docker, Linux, Vercel and CI/CD." width="100%" />
 
-## Selected work
+## Featured projects
 
 <p>
   <a href="https://github.com/Saif-Ali-109/Fleet"><img src="assets/fleet-soft.svg" alt="Fleet: multi-agent GitHub issue analysis and implementation workflow." width="49%" /></a>
@@ -21,7 +19,7 @@ Based in Islamabad, Pakistan. Currently pursuing a BS in Computer Science at Bah
   <a href="https://github.com/Saif-Ali-109/Self-Healer"><img src="assets/self-healer-soft.svg" alt="Self-Healer: automated diagnosis and recovery workflow experiments." width="49%" /></a>
 </p>
 
-<sub>Select a project card to view its public repository.</sub>
+<sub>Agentic automation, evidence-driven RAG, and autonomous software recovery.</sub>
 
 ## Activity
 
