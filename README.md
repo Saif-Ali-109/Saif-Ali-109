@@ -49,8 +49,8 @@ I build practical AI-powered applications, agent workflows, and developer tools.
 
 ### 📊 GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Saif-Ali-109&show_icons=true&hide_border=true&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Saif-Ali-109&layout=compact&hide_border=true)
+![GitHub Stats](https://saif-github-readme-stats.vercel.app/api?username=Saif-Ali-109&show_icons=true&hide_border=true&rank_icon=github)
+![Top Languages](https://saif-github-readme-stats.vercel.app/api/top-langs/?username=Saif-Ali-109&layout=compact&hide_border=true)
 
 ---
 
